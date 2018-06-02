@@ -13,6 +13,4 @@ Include in your scene at the point you want to collect the timer data: <br>
 and additionally this piece to receive:<br>
 **this.scenes = this.scene.manager.scenes;<br>**
 **this.scene.get(this.scenes[this.scenes.length - 1]).events.on('receiveTimer', function (formattedTime, hoursPlayed) { this.timerData = [formattedTime, hoursPlayed]; }, this); <br>**
-<br>
-
 the data will be stored in this.timerData
