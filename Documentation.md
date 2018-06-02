@@ -14,3 +14,7 @@ and additionally this piece to receive:<br>
 **this.scenes = this.scene.manager.scenes;<br>**
 **this.scene.get(this.scenes[this.scenes.length - 1]).events.on('receiveTimer', function (formattedTime, hoursPlayed) { this.timerData = [formattedTime, hoursPlayed]; }, this); <br>**<br>
 the data will be stored in this.timerData
+
+## Stop Timer 
+add this code where appropriate<br>
+**this.events.emit('stopTimer');**
