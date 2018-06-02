@@ -4,6 +4,8 @@ Include at the end of the scene: <br>
 **this.events.emit('updateLevel'); <br>**
 
 ## receive display timer value : 
+2 globale variables: <br> 
+this.timerData;  &     this.scenes; <br>
 
 Include in your scene where you want to get the timer data: <br>
 **this.events.emit('getTimer'); <br>**
