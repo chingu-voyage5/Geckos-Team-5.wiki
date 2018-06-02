@@ -3,6 +3,10 @@
 Include at the end of the scene: <br>
 **this.events.emit('updateLevel'); <br>**
 
+## Start Timer 
+add this code where appropriate<br>
+**this.events.emit('startTimer');**
+
 ## receive display timer value : 
 you need 2 globale variables: <br> 
 **this.timerData;  &     this.scenes; <br>**
