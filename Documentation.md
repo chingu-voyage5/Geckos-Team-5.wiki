@@ -17,3 +17,10 @@ add this code where appropriate<br>
 It follows the following format: [ 0, 0, :, 0, 0, 0 ] <br>
 index 0+1 --> min / index 2 is just a semicolon , index 2+3 are seconds and the last one, index 5 are the hours played. The semicolon is for easier formatting into strings, but i can change it if it isn't appropriate <br>
 
+### Change Timer from other scene:
+`this.registry.set('TIMER', [1, 0, ':', 0, 0, 0]);`<br>
+do not forget the format for [0, 0, ':', 0, 0, 0] ([1 min num, 2 min num , ':', 1 sec num, 2 sec num, hour number]) <br>
+
+### Change Score
+`this.registry.set('SCORE', newScore);`<br>
+newScore is a normal number like 12400.
