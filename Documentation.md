@@ -35,3 +35,4 @@ its a number
 ### Change Score
 `this.registry.set('SCORE', newScore);`<br>
 newScore is a normal number like 12400.
+so you would first access the score change it and set it anew
