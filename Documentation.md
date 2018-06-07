@@ -19,7 +19,7 @@ index 0+1 --> min / index 2 is just a semicolon , index 2+3 are seconds and the 
 
 ### Change Timer from other scene:
 `this.registry.set('TIMER', [1, 0, ':', 0, 0, 0]);`<br>
-do not forget the format for [0, 0, ':', 0, 0, 0] ([1 min num, 2 min num , ':', 1 sec num, 2 sec num, hour number]) <br>
+do not forget the format for newNumber [0, 0, ':', 0, 0, 0] ([1 min num, 2 min num , ':', 1 sec num, 2 sec num, hour number]) <br>
 
 ### Change Score
 `this.registry.set('SCORE', newScore);`<br>
