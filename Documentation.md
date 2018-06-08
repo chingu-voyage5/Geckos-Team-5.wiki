@@ -1,9 +1,9 @@
 # UI Scene
-### Level
+1. ### Level
 https://github.com/chingu-voyage5/Geckos-Team-5/wiki/UI-Scene#level
-### Timer
+2. ### Timer
 https://github.com/chingu-voyage5/Geckos-Team-5/wiki/UI-Scene#timer
-### Score
+3. ### Score
 https://github.com/chingu-voyage5/Geckos-Team-5/wiki/UI-Scene#score
-### Lifes
+4. ### Lifes
 https://github.com/chingu-voyage5/Geckos-Team-5/wiki/UI-Scene#lifes
