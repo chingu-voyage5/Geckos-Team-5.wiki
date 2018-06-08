@@ -1,4 +1,4 @@
-_# Level_
+> # Level
 ### Increasing the Level display text by 1: 
 `this.events.emit('updateLevel');`<br>
 Include at the end of the scene: <br>
@@ -7,7 +7,7 @@ Include at the end of the scene: <br>
 ***
 ***
 
-_# Timer_
+> # Timer
 ### Start Timer 
 `this.events.emit('startTimer');` <br>
 add this code where appropriate<br>
@@ -30,7 +30,7 @@ index 0+1 --> min / index 2 is just a semicolon , index 2+3 are seconds and the 
 ***
 ***
 
-_# Score_
+> # Score
 ### Access Score
 `this.registry.list.SCORE;` <br>
 its a number
