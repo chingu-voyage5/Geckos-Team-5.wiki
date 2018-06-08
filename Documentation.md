@@ -36,3 +36,16 @@ its a number
 `this.registry.set('SCORE', newScore);`<br>
 newScore is a normal number like 12400. <br>
 so you would first access the score change it and set it anew
+
+
+***
+
+### Access Lifes
+`this.registry.list.HEARTS;` <br>
+its a number
+
+### Change Life
+`this.registry.set('HEARTS', newLifeAmount);`<br>
+newLifeAmount is a normal number like 5. <br>
+so you would first access the score change it and set it anew. <br>
+Everytime the Life Amount is changed it will destroy all displayed hearts and display the new amount, so please bound functions to the HEARTS amount in the registry and not the number of heart objects in the object manager
