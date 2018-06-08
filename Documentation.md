@@ -5,6 +5,7 @@ Include at the end of the scene: <br>
 
 
 ***
+***
 
 # Timer
 ### Start Timer 
@@ -27,6 +28,7 @@ index 0+1 --> min / index 2 is just a semicolon , index 2+3 are seconds and the 
 
 
 ***
+***
 
 # Score
 ### Access Score
@@ -39,6 +41,7 @@ newScore is a normal number like 12400. <br>
 so you would first access the score change it and set it anew
 
 
+***
 ***
 
 # Lives
